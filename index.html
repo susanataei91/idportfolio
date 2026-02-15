@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susan Ataei Masjedloo, Ph.D. | Instructional Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Noto Serif', serif; }
+        .font-sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        .category-btn.active { border-color: #1c1917; color: #1c1917; opacity: 1; }
+        html { scroll-behavior: smooth; }
+        .project-card { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-[#FDFCF8] text-[#332F2E] selection:bg-stone-200">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-[#FDFCF8]/90 backdrop-blur-sm border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-xl font-semibold tracking-tight italic text-stone-900">Susan Ataei Masjedloo, Ph.D.</span>
+                <span class="font-sans text-[9px] uppercase tracking-[0.2em] text-stone-500 font-bold">Instructional Designer & Educator</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-medium font-sans uppercase tracking-widest text-stone-500">
+                <a href="#projects" class="hover:text-stone-900 transition">Portfolio</a>
+                <a href="#about" class="hover:text-stone-900 transition">Philosophy</a>
+                <a href="#contact" class="hover:text-stone-900 transition">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-5xl mx-auto px-6 py-28">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-medium leading-[1.1] mb-8 text-stone-900">
+                Humanizing <span class="italic text-stone-500 text-6xl md:text-8xl block">Learning Design.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-stone-600 leading-relaxed italic mb-10 border-l-2 border-stone-200 pl-8">
+                Leveraging a decade of higher education experience and a Ph.D. in Education to design inclusive, student-centered, research-informed learning experiences for global learners.
+            </p>
+            <div class="flex flex-wrap gap-x-8 gap-y-4 font-sans text-xs uppercase tracking-[0.2em] font-bold text-stone-400">
+                <div class="flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4"></i> Adjunct @ Roosevelt</div>
+                <div class="flex items-center gap-2"><i data-lucide="graduation-cap" class="w-4 h-4"></i> OSU Alumna</div>
+                <div class="flex items-center gap-2" title="Expertise in designing and instructing for asynchronous online, synchronous online, and in-person environments">
+                    <i data-lucide="check-circle" class="w-4 h-4 text-stone-500"></i> Hybrid & Online Course Expert
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-16 gap-8 border-t border-stone-200 pt-12">
+            <h2 class="text-2xl font-medium">Work Portfolio</h2>
+            <div id="filter-buttons" class="flex flex-wrap gap-x-6 gap-y-3 font-sans text-[10px] uppercase tracking-widest font-bold">
+                <button onclick="updateFilter('all', event)" class="category-btn active border-b-2 border-stone-800 pb-1 transition-all">All Work</button>
+                <button onclick="updateFilter('corporate', event)" class="category-btn border-b-2 border-transparent pb-1 transition-all text-stone-400 hover:text-stone-600">Corporate</button>
+                <button onclick="updateFilter('higher-ed', event)" class="category-btn border-b-2 border-transparent pb-1 transition-all text-stone-400 hover:text-stone-600">Higher Ed</button>
+                <button onclick="updateFilter('workshops', event)" class="category-btn border-b-2 border-transparent pb-1 transition-all text-stone-400 hover:text-stone-600">Workshops</button>
+            </div>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20">
+            <!-- Project cards injected by JS -->
+        </div>
+    </section>
+
+    <!-- About & Philosophy -->
+    <section id="about" class="bg-[#2D2A27] text-[#FDFCF8] py-32 mt-24">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-5 gap-16 items-start">
+                <div class="md:col-span-3">
+                    <span class="font-sans text-[10px] uppercase tracking-[0.3em] text-stone-400 font-bold block mb-6">Philosophy of Inclusion</span>
+                    <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-8 italic">Asset-based design for a diverse world.</h2>
+                    <p class="text-stone-400 text-lg leading-relaxed mb-12 italic">
+                        "My research explores how educators can enact culturally responsive pedagogy by drawing on students' personal experiences and cultural knowledge."
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-8">
+                        <div>
+                            <h4 class="font-medium text-xl mb-2 flex items-center gap-2"><i data-lucide="globe" class="w-5 h-5 text-stone-500"></i> Translanguaging</h4>
+                            <p class="text-stone-500 text-sm">Designing spaces that value the full linguistic repertoire of multilingual learners (Fluent in 4 languages).</p>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-xl mb-2 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5 text-stone-500"></i> Ethics-Driven</h4>
+                            <p class="text-stone-500 text-sm">Recognized as an OSU Ethics Fellow for my work on human values in education and digital environments.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-2 space-y-8 border-l border-stone-700 pl-8">
+                    <span class="font-sans text-[10px] uppercase tracking-[0.3em] text-stone-400 font-bold block text-sm">Technical Proficiency</span>
+                    <div class="space-y-4 font-sans">
+                        <div>
+                            <span class="text-[10px] text-stone-500 uppercase block mb-1">Authoring Tools</span>
+                            <p class="text-sm">Articulate Storyline, Rise 360, Adobe Creative Cloud</p>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-stone-500 uppercase block mb-1">Modality</span>
+                            <p class="text-sm">Asynchronous & Synchronous Online, In-Person Instruction</p>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-stone-500 uppercase block mb-1">Methods</span>
+                            <p class="text-sm">ADDIE, Backward Design, Culturally Responsive Pedagogy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Publications -->
+    <section class="max-w-5xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-20">
+        <div>
+            <h3 class="font-sans text-[10px] uppercase tracking-[0.3em] text-stone-400 font-bold mb-8">Recognitions</h3>
+            <ul class="space-y-6">
+                <li class="flex gap-4">
+                    <span class="font-bold text-stone-300 italic">2023</span>
+                    <div>
+                        <p class="font-medium">Teaching & Learning Dissertation Scholarship</p>
+                        <p class="text-xs text-stone-500 font-sans">Ohio State University</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <span class="font-bold text-stone-300 italic">2021</span>
+                    <div>
+                        <p class="font-medium">Ethics Circle Fellowship</p>
+                        <p class="text-xs text-stone-500 font-sans">OSU Center for Ethics and Human Values</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-sans text-[10px] uppercase tracking-[0.3em] text-stone-400 font-bold mb-8">Publications</h3>
+            <p class="text-sm text-stone-600 italic leading-relaxed">
+                "Teacher agency in creating multilingual and multicultural pedagogies in college classrooms." — IGI Global (2022)
+            </p>
+            <div class="mt-8 pt-8 border-t border-stone-100 flex items-center gap-4">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-stone-400"></i>
+                <a href="#" class="font-sans text-[10px] uppercase tracking-widest font-bold underline underline-offset-4">View All Publications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-2xl mx-auto px-6 py-32 text-center">
+        <h2 class="text-4xl font-medium mb-6 italic">Let's design for impact.</h2>
+        <p class="text-stone-500 italic mb-12">Curriculum development, instructional design, or academic collaboration.</p>
+        <div class="flex flex-wrap justify-center gap-12 font-sans text-xs uppercase tracking-widest font-bold">
+            <a href="mailto:smasjedloo@roosevelt.edu" class="border-b-2 border-stone-800 pb-2 hover:text-stone-400 transition">Email Susan</a>
+            <a href="#" class="border-b-2 border-stone-800 pb-2 hover:text-stone-400 transition">LinkedIn</a>
+        </div>
+    </section>
+
+    <footer class="border-t border-stone-200 py-20 bg-[#F5F3EF]">
+        <div class="max-w-5xl mx-auto px-6 text-center text-stone-400 font-sans text-[10px] uppercase tracking-widest font-bold">
+            © <span id="year"></span> Susan Ataei Masjedloo, Ph.D. — Hybrid Learning Expert
+        </div>
+    </footer>
+
+    <script>
+        const projects = [
+            { id: 1, title: "Leadership Essentials 101", category: "corporate", type: "E-Learning", description: "Multi-modal series for managers on conflict resolution.", tags: ["Storyline", "LMS"] },
+            { id: 2, title: "Intro to Data Ethics", category: "higher-ed", type: "Course Module", description: "A 4-week module for Computer Science undergraduates.", tags: ["Canvas", "Pedagogy"] },
+            { id: 3, title: "Remote Collaboration", category: "workshops", type: "VILT", description: "Interactive Miro activities for hybrid teams.", tags: ["Facilitation", "Miro"] },
+            { id: 4, title: "Cybersecurity Job Aid", category: "corporate", type: "Technical Guide", description: "Visual guide for non-technical staff security.", tags: ["InDesign", "Security"] }
+        ];
+
+        function renderProjects(filter = 'all') {
+            const grid = document.getElementById('projects-grid');
+            grid.innerHTML = '';
+            const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+            
+            filtered.forEach(p => {
+                grid.innerHTML += `
+                    <div class="group cursor-pointer project-card">
+                        <div class="aspect-[4/3] bg-[#F5F3EF] mb-6 overflow-hidden flex items-center justify-center border border-stone-100 shadow-sm group-hover:shadow-md transition-all">
+                             <i data-lucide="layout" class="w-12 h-12 text-stone-200 group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="font-sans text-[10px] uppercase tracking-[0.2em] text-stone-400 font-bold">${p.type}</div>
+                            <h3 class="text-2xl font-medium text-stone-900 group-hover:underline decoration-stone-300 underline-offset-4">${p.title}</h3>
+                            <p class="text-stone-600 italic line-clamp-2">${p.description}</p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                ${p.tags.map(t => `<span class="text-[10px] font-sans uppercase tracking-widest border border-stone-200 px-2 py-0.5 rounded text-stone-500 italic">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            // Re-initialize icons for new elements
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        }
+
+        function updateFilter(cat, event) {
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active', 'border-stone-800', 'text-stone-900');
+                btn.classList.add('border-transparent', 'text-stone-400');
+            });
+            event.target.classList.add('active', 'border-stone-800', 'text-stone-900');
+            event.target.classList.remove('border-transparent', 'text-stone-400');
+            renderProjects(cat);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            renderProjects();
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
